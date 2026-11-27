@@ -97,3 +97,7 @@ verify
 
 一份计划只开一个文档（`closeall` + 一次 `new`，驱动会拒绝第二个 `new`），`reset` 可以清空当前文档原地重画。
 配套的 `solidworks-modeling` skill 里有完整命令表、一个验证过的完整例子（带 37° 斜孔的连杆）和常见失败码。
+
+## 常见问题
+
+如果 `dsh plugin add` 报 `schannel: next InitializeSecurityContext failed: CRYPT_E_NO_REVOCATION_CHECK`，说明网络连不上证书吊销列表。执行一次 `git config --global http.schannelCheckRevoke false`，再装即可。

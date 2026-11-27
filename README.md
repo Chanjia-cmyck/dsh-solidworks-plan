@@ -126,3 +126,7 @@ A plan opens exactly one document (`closeall` + one `new`; the driver rejects a 
 clears the current document so you can rebuild in place. The `solidworks-modeling` skill carries the full
 command reference, a verified worked example (a link bracket with a 37 degree cross hole) and the failure
 codes worth reading.
+
+## Troubleshooting
+
+If `dsh plugin add` fails with `schannel: next InitializeSecurityContext failed: CRYPT_E_NO_REVOCATION_CHECK`, the network cannot reach the certificate revocation list. Turn that check off for git once: `git config --global http.schannelCheckRevoke false`, then install again.
