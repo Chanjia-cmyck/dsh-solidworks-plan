@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="SolidWorks startup: two tools replace screenshot guessing">
+  <rect width="640" height="300" rx="16" fill="#0f172a"/>
+  <text x="32" y="52" font-family="Segoe UI, sans-serif" font-size="24" font-weight="600" fill="#f8fafc">SolidWorks modelling</text>
+  <text x="32" y="80" font-family="Segoe UI, sans-serif" font-size="14" fill="#94a3b8">Start the app, then replay one millimetre-based plan. No screenshots, no retry loops.</text>
+
+  <rect x="32" y="104" width="270" height="72" rx="10" fill="#1b2536" stroke="#4d6bfe" stroke-width="1.5"/>
+  <text x="50" y="132" font-family="Consolas, monospace" font-size="15" fill="#93c5fd">solidworks_status</text>
+  <text x="50" y="158" font-family="Segoe UI, sans-serif" font-size="13" fill="#cbd5e1">read-only, under 1 second</text>
+
+  <rect x="338" y="104" width="270" height="72" rx="10" fill="#1b2536" stroke="#4d6bfe" stroke-width="1.5"/>
+  <text x="356" y="132" font-family="Consolas, monospace" font-size="15" fill="#93c5fd">solidworks_ready + build</text>
+  <text x="356" y="158" font-family="Segoe UI, sans-serif" font-size="13" fill="#cbd5e1">launch, new part, build from a plan</text>
+
+  <rect x="32" y="200" width="576" height="64" rx="10" fill="#111b2b" stroke="#26364f"/>
+  <text x="50" y="226" font-family="Consolas, monospace" font-size="13" fill="#86efac">{"ok":true,"document":"零件1","checks":["bbox-mm -41 0 -41 128 50 41"]}</text>
+  <text x="50" y="248" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">one plan, one call, one JSON line</text>
+</svg>

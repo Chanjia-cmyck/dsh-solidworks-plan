@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SolidWorks modelling",
+    "description": "Start SolidWorks, then build a simple part from a millimetre-based plan: extrude, cut, revolve and reference planes through one deterministic tool call.",
+    "detail": "docs/DETAIL.md"
+  }
+}

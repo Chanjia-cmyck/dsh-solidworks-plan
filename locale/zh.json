@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SolidWorks 建模",
+    "description": "一句话启动 SolidWorks，再用一份毫米级建模计划一次建出简单零件：拉伸、切除、旋转、基准面都由插件确定性执行，不截图、不试错。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

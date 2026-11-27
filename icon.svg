@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SolidWorks startup">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <g fill="none" stroke="#4d6bfe" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M32 13 51 23.5v17L32 51 13 40.5v-17Z"/>
+    <path d="M13 23.5 32 34l19-10.5M32 34v17"/>
+  </g>
+  <circle cx="49" cy="49" r="7" fill="#22c55e"/>
+  <path d="M45.6 49h6.8M49 45.6v6.8" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
